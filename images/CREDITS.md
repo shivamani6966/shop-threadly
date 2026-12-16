@@ -1,0 +1,35 @@
+# Photo sources
+
+Unsplash (Unsplash License).
+
+- shirt_0.jpg: https://images.unsplash.com/photo-1621072156002-e2fccdc0b176
+- shirt_1.jpg: https://images.unsplash.com/photo-1626557981101-aae6f84aa6ff
+- shirt_2.jpg: https://images.unsplash.com/photo-1624835567150-0c530a20d8cc
+- shirt_3.jpg: https://images.unsplash.com/photo-1642764873649-5c228ce3fe74
+- dress_0.jpg: https://images.unsplash.com/photo-1567966456076-905a50a06d8c
+- dress_1.jpg: https://images.unsplash.com/photo-1721990336298-90832e791b5a
+- dress_2.jpg: https://images.unsplash.com/photo-1657373307141-349a3393d4d9
+- dress_3.jpg: https://images.unsplash.com/photo-1629737168222-baad8ecacebe
+- tee_0.jpg: https://images.unsplash.com/photo-1515886657613-9f3515b0c78f
+- tee_1.jpg: https://images.unsplash.com/photo-1581655353564-df123a1eb820
+- tee_2.jpg: https://images.unsplash.com/photo-1779040622256-fe3f55dde2b1
+- tee_3.jpg: https://images.unsplash.com/photo-1583743814966-8936f5b7be1a
+- jacket_0.jpg: https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504
+- jacket_1.jpg: https://images.unsplash.com/photo-1507680434567-5739c80be1ac
+- jacket_2.jpg: https://images.unsplash.com/photo-1614252368727-99517bc90d7b
+- jacket_3.jpg: https://images.unsplash.com/photo-1578198576866-7e0ba6078128
+- jeans_0.jpg: https://images.unsplash.com/photo-1631112230741-446762ee05ac
+- jeans_1.jpg: https://images.unsplash.com/photo-1773556663208-a03e86597258
+- jeans_2.jpg: https://images.unsplash.com/photo-1602293589930-45aad59ba3ab
+- jeans_3.jpg: https://images.unsplash.com/photo-1770795945883-96c07ae379dc
+- shoes_0.jpg: https://images.unsplash.com/photo-1759306188476-99169b6259e3
+- shoes_1.jpg: https://images.unsplash.com/photo-1668069226492-508742b03147
+- shoes_2.jpg: https://images.unsplash.com/photo-1614252235316-8c857d38b5f4
+- shoes_3.jpg: https://images.unsplash.com/photo-1603191659812-ee978eeeef76
+- bags_0.jpg: https://images.unsplash.com/photo-1605733513597-a8f8341084e6
+- bags_2.jpg: https://images.unsplash.com/photo-1705909237050-7a7625b47fac
+- bags_3.jpg: https://images.unsplash.com/photo-1594223274512-ad4803739b7c
+- store_0.jpg: https://images.unsplash.com/photo-1558769132-cb1aea458c5e
+- store_1.jpg: https://images.unsplash.com/photo-1777915836952-3c54a7888145
+- store_2.jpg: https://images.unsplash.com/photo-1483985988355-763728e1935b
+- store_3.jpg: https://images.unsplash.com/photo-1768758533474-5cd148638a98
